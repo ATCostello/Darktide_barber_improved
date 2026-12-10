@@ -18,6 +18,15 @@ return {
 						default_value = true,
 						tooltip = "mod_name_pizazz_tooltip",
 					},
+					{
+						setting_id = "height_unit",
+						type = "dropdown",
+						default_value = "meters",
+						options = {
+							{ text = "height_unit_meters", value = "meters" },
+							{ text = "height_unit_feet", value = "feet" },
+						},
+					},
 				},
 			},
 		},

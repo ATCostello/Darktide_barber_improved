@@ -62,32 +62,27 @@ mod.localisation = {
 
 	mod_name_pizazz_toggle = {
 		en = "Enable Name Pizazz",
-		ru = "Включить красочные имена",
-		["zh-cn"] = "启用名称特效",
-		["zh-tw"] = "啟用名稱特效",
 	},
 	mod_name_pizazz_tooltip = {
 		en = "Toggles the rainbow colours effect on the mod name text. Requires a reload.\nIf enabled, you will get a small euphoric experience everytime you scroll through the mod menu, \nIf disabled - you will be a John Darktide and have no rainbow sprinkles (but I'll love you anyway).",
-		ru = "Включает радужный эффект для текста имени мода. Требуется перезагрузка.\nЕсли включено, вы будете получать небольшой эйфорический опыт каждый раз, когда прокручиваете меню модов.\nЕсли выключено - вы будете Джоном Дарктайдом и без радужных посыпок (но я все равно буду вас любить).",
-		["zh-cn"] = "切换模组名称的彩虹颜色效果。需要重新加载。\n启用后，每次滚动模组菜单时你都会获得小小的愉悦体验。\n禁用后，你将失去彩虹点缀（但我仍然爱你）。",
-		["zh-tw"] = "切換模組名稱的彩虹顏色效果。需要重新載入。\n啟用後，每次滾動模組選單時你都會獲得小小的愉悅體驗。\n停用後，你將成為一般的黑暗潮汐玩家，失去彩虹點綴（但我仍然愛你）。",
 	},
 	general_settings = {
 		en = "{#color(" .. colours.title .. ")}General Settings{#reset()}",
-		ru = "{#color(" .. colours.title .. ")}Основные настройки{#reset()}",
-		["zh-cn"] = "{#color(" .. colours.title .. ")}通用设置{#reset()}",
-		["zh-tw"] = "{#color(" .. colours.title .. ")}一般設定{#reset()}",
+	},
+	height_unit = {
+		en = "Height unit",
+	},
+	height_unit_meters = {
+		en = "Meters (m)",
+	},
+	height_unit_feet = {
+		en = "Feet/Inches (ft)",
 	},
 	placeholder = {
 		en = "",
-		["zh-cn"] = "",
-		["zh-tw"] = "",
 	},
 	placeholder_tooltip = {
 		en = "A placeholder entry to initialise the mod menu, does not do anything yet.\nMore features may be added at some point.",
-		ru = "Заглушка для инициализации меню мода, пока ничего не делает.\nВозможно, в будущем будут добавлены дополнительные функции.",
-		["zh-cn"] = "用于初始化模组菜单的占位符，目前没有任何功能。\n后续可能会添加更多功能。",
-		["zh-tw"] = "用於初始化模組選單的佔位符，目前沒有任何功能。\n後續可能會添加更多功能。",
 	},
 }
 
